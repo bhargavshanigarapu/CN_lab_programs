@@ -1,0 +1,173 @@
+# STANDARD NETWORK HARDWARE COMPONENTS
+Microsoft Windows [Version 10.0.26300.10251]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\User\OneDrive\Desktop\CN_lab\SNHC_expriment>ipconfig
+
+Windows IP Configuration
+
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::59a7:b377:2d0f:b1aa%12
+   IPv4 Address. . . . . . . . . . . : 172.19.62.28
+   Subnet Mask . . . . . . . . . . . : 255.255.192.0
+   Default Gateway . . . . . . . . . : 172.19.0.1
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 10:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::56b4:883f:da39:4c79%15
+   IPv4 Address. . . . . . . . . . . : 192.168.137.1
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . :
+
+C:\Users\User\OneDrive\Desktop\CN_lab\SNHC_expriment>ipconfig/all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : BHARGAV18
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek PCIe GbE Family Controller
+   Physical Address. . . . . . . . . : E4-54-E8-42-8A-47
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::59a7:b377:2d0f:b1aa%12(Preferred)
+   IPv4 Address. . . . . . . . . . . : 172.19.62.28(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.192.0
+   Lease Obtained. . . . . . . . . . : 22 December 2026 13:24:59
+   Lease Expires . . . . . . . . . . : 22 December 2026 14:59:53
+   Default Gateway . . . . . . . . . : 172.19.0.1
+   DHCP Server . . . . . . . . . . . : 172.19.0.1
+   DHCPv6 IAID . . . . . . . . . . . : 165958888
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-30-3B-90-F1-E4-54-E8-42-8A-47
+   DNS Servers . . . . . . . . . . . : 8.8.8.8
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : C8-58-C0-81-19-A7
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Intel(R) Wireless-AC 9560
+   Physical Address. . . . . . . . . : C8-58-C0-81-19-A6
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 10:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : CA-58-C0-81-19-A6
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::56b4:883f:da39:4c79%15(Preferred)
+   IPv4 Address. . . . . . . . . . . : 192.168.137.1(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . :
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+C:\Users\User\OneDrive\Desktop\CN_lab\SNHC_expriment>ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\Users\User\OneDrive\Desktop\CN_lab\SNHC_expriment>ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\Users\User\OneDrive\Desktop\CN_lab\SNHC_expriment>ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=17ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=18ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=17ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=17ms TTL=115
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 17ms, Maximum = 18ms, Average = 17ms
+
+C:\Users\User\OneDrive\Desktop\CN_lab\SNHC_expriment>nslookup google.com
+Server:  dns.google
+Address:  8.8.8.8
+
+Non-authoritative answer:
+Name:    google.com
+Addresses:  2404:6800:4000:101f::66
+          2404:6800:4000:101f::8b
+          2404:6800:4000:101f::8a
+          2404:6800:4000:101f::71
+          192.178.174.101
+          192.178.174.138
+          192.178.174.102
+          192.178.174.139
+          192.178.174.113
+          192.178.174.100
+
+
+C:\Users\User\OneDrive\Desktop\CN_lab\SNHC_expriment>tracert google.com
+
+Tracing route to google.com [192.178.174.102]
+over a maximum of 30 hops:
+
+  1     *       <1 ms     1 ms  172.19.0.1
+  2     2 ms     1 ms     2 ms  static-14-192-0-209.ctrls.in [14.192.0.209]
+  3     2 ms     1 ms     1 ms  198.18.54.12
+  4     *        1 ms     1 ms  10.127.45.36
+  5     *        *        2 ms  10.127.45.25
+  6     *       18 ms    14 ms  198.18.5.251
+  7     *        *        *     Request timed out.
+  8    23 ms    23 ms    23 ms  142.250.174.44
+  9    15 ms    15 ms    15 ms  lcbomo-in-f102.1e100.net [192.178.174.102]
+
+Trace complete.
+
+C:\Users\User\OneDrive\Desktop\CN_lab\SNHC_expriment>getmac
+
+Physical Address    Transport Name
+=================== ==========================================================
+C8-58-C0-81-19-A6   Media disconnected
+E4-54-E8-42-8A-47   \Device\Tcpip_{9AEEAAAC-1A70-4FD4-8606-077FC12BB8EF}
+CA-58-C0-81-19-A6   \Device\Tcpip_{F4BAD67E-8F76-4997-B336-2A7505A04A01}
+
